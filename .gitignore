@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Raw downloaded data: keep folder scaffolding, ignore contents.
+data_raw/**
+!data_raw/
+!data_raw/README.md
+!data_raw/**/
+!data_raw/**/.gitkeep
