@@ -7,3 +7,6 @@ data_raw/**
 !data_raw/README.md
 !data_raw/**/
 !data_raw/**/.gitkeep
+
+# Oversized generated CSV; keep compact RDS and regenerate CSV locally if needed.
+data_processed/analysis_ready/fies_preliminary_household.csv
